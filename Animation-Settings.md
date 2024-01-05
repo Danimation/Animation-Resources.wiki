@@ -58,6 +58,8 @@ For Auto Mix the settings are going to be as follows:
 
 The difference between Spline and Auto Mix is how Maya interprets the tangent handles. Spline tangents tend to be a bit floaty by default and include a bunch of overshoots. Auto Mix tends to clamp the tangent handles and has a smoother interpolation between keys.
 
+***
+
 ### Important Notes
 
 Maya will not change the tangents of existing animation when you change the settings, that has to be done manually. That can be done by changing the tangents of selected keys.
