@@ -1,0 +1,13 @@
+Playblast settings can be changed at any time but I have a few preferred settings that I usually use.
+ 
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/9ee348e3-7cb5-42ec-905e-92866df58851)
+
+When setting up your playblasts you want to be aware of a couple of settings:
+
+1. Format and Encoding
+2. Quality
+3. Display Size
+4. File name and save location 
+
+By default Maya has two options for format
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/c1b36528-3071-41c7-885c-61f57a6a0dad)
