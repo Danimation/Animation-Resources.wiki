@@ -8,3 +8,5 @@ There are my primary settings that I set and forget and there are my secondary s
 
 These settings are changed within the preferences menu in Maya.
 
+In the preferences menu, you want to change the Time Slider settings to match the image bellow:
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/9cb5d261-1d7b-4fb1-8941-204c73a5f7a7)
