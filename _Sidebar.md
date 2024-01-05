@@ -1,10 +1,10 @@
-Home
-Animation Settings
-Playblast Settings
-Blocking
-Posing
-Reference
-Tools and Plugins
-Custom Hotkeys
-Resources
-Software
+*Home
+*[Animation Settings](https://github.com/Danimation/Animation-Resources/wiki/Animation-Settings)
+*Playblast Settings
+*Blocking
+*Posing
+*Reference
+*Tools and Plugins
+*Custom Hotkeys
+*Resources
+*Software
