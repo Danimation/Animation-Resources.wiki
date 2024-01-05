@@ -20,4 +20,8 @@ Will create an image sequence from the viewport. You can use multiple encoding o
 
 * AVI
 
-This is Maya's default video format for playblasts. 
+This is Maya's default video format for playblasts. It works fairly well but tends to create fairly large files as opposed to other formats.  
+
+* QT
+
+This is the format that uses the Quicktime Codecs and creates an MP4 video file. The advantage of using this format is that it creates a smaller video format. 
