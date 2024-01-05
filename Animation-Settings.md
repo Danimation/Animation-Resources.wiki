@@ -31,3 +31,7 @@ This will affect the speed at which Maya will play your animation in the viewpor
 These settings are changed within the preferences menu in Maya. They are changed depending on whether you are working on blocking or if you have progressed to spline.
 
 For blocking you want to be working with Stepped tangents. 
+
+* Blocking settings
+
+When blocking you primarily want your tangents set to stepped so that doing iteration, timing and posing is easier. For making settings to how Maya sets the type of tangent you are going to make changes to 
