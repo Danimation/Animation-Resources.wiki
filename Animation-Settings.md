@@ -61,5 +61,8 @@ The difference between Spline and Auto Mix is how Maya interprets the tangent ha
 ### Important Notes
 
 Maya will not change the tangents of existing animation when you change the settings, that has to be done manually. That can be done by changing the tangents of selected keys.
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/bf0d5f26-d0d7-4f89-aa65-51532f6e8017)
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/9edad3a3-1106-423b-9abc-3c83bf38b189)
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/e1e0be09-5975-40f7-9764-6efafe1c0efb)
 
-*Select all the objects that you want to change the tangent types on. Navigate to the timeline and double-click the time line so it highlights red. Then you will right-click, navigate to Tangents and select your preferred Tangent type.
+_*Select all the objects that you want to change the tangent types on. Navigate to the timeline and double-click the timeline so it highlights red. Then you will right-click, navigate to Tangents and select your preferred Tangent type._
