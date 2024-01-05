@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/Danimation/Animation-Resources/wiki)
 * [Animation Settings](https://github.com/Danimation/Animation-Resources/wiki/Animation-Settings)
 * Playblast Settings
 * Blocking
