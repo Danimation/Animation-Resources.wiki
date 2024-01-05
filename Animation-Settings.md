@@ -26,6 +26,8 @@ This will affect the framerate you are going to be animating at and playblasting
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/7a26d186-9d15-4318-ae9b-6e563cf64f0b)
 This will affect the speed at which Maya will play your animation in the viewport. You want to set that to be the same as your framerate for animation. 
 
+***
+
 * ## Secondary Settings 
 
 These settings are changed within the preferences menu in Maya. They are changed depending on whether you are working on blocking or if you have progressed to spline.
