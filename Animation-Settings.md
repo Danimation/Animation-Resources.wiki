@@ -32,6 +32,34 @@ These settings are changed within the preferences menu in Maya. They are changed
 
 For blocking you want to be working with Stepped tangents. 
 
+For making settings to how Maya sets the type of tangent you are going to make changes to the animation settings.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/1d168510-3d49-4854-92f3-92921650d13c)
+
 * Blocking settings
 
-When blocking you primarily want your tangents set to stepped so that doing iteration, timing and posing is easier. For making settings to how Maya sets the type of tangent you are going to make changes to 
+When blocking you primarily want your tangents set to stepped so that doing iteration, timing and posing is easier.
+
+The way you are going to do this in settings is by changing the settings on the default in and out tangent. You are going to change these settings to the following: 
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/557ce693-93c3-41a0-a421-9c8005a5f724)
+
+* Spline settings
+
+When you have moved on from your blocking and you want to start splining your animation and working on polish, you are going to change the default tangents type.
+
+There are two different configurations you can change the tangent types two. Spline and Auto Mix.
+
+For spline your settings are going to be as follows:
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/ff8f4937-a657-4921-ad4a-5ca46d44ee4e)
+
+For Auto Mix the settings are going to be as follows:
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/da79c9ac-e142-400f-a6a5-6519c8d78d2d)
+
+The difference between Spline and Auto Mix is how Maya interprets the tangent handles. Spline tangents tend to be a bit floaty by default and include a bunch of overshoots. Auto Mix tends to clamp the tangent handles and has a smoother interpolation between keys.
+
+### Important Notes
+
+Maya will not change the tangents of existing animation when you change the settings, that has to be done manually. That can be done by changing the tangents of selected keys.
+
+*Select all the objects that you want to change the tangent types on. Navigate to the timeline and double-click the time line so it highlights red. Then you will right-click, navigate to Tangents and select your preferred Tangent type.
