@@ -10,4 +10,5 @@ When setting up your playblasts you want to be aware of a couple of settings:
 4. File name and save location 
 
 By default Maya has two options for format
+
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/c1b36528-3071-41c7-885c-61f57a6a0dad)
