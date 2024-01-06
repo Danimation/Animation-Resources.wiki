@@ -1,6 +1,6 @@
 * [Home](https://github.com/Danimation/Animation-Resources/wiki)
 * [Animation Settings](https://github.com/Danimation/Animation-Resources/wiki/Animation-Settings)
-* Playblast Settings
+* [Playblast Settings](https://github.com/Danimation/Animation-Resources/wiki/Playblast-Settings)
 * Blocking
 * Posing
 * Reference
