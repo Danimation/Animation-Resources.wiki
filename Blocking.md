@@ -22,5 +22,12 @@ In blocking A you can add in some inbetweens, but it is important to remember th
 
 ## Blocking B
 
-Here is where you can start adding more details. I recommend that you still keep working with stepped tangents. You want to have all your key poses and breakdowns. You can still be changing timing, but look into finishing your timing in this stage so that you can working on finer details and polish 
+Here is where you can start adding more details. I recommend that you still keep working with stepped tangents. You want to have all your key poses and breakdowns done so that you can starting adding in some inbetweens.  
 
+Most of your general posing is done, you can still be changing timing, but look into finishing your timing in this stage so that you can working on finer details and polish in the next stages.
+
+## Spline 
+
+At this stage you are going to change from stepped tangents to spline tangents. 
+
+One of the main things to note about changing from stepped tangents to spline tangents is that your animation now might end up looking a bit floaty or feel off in the overall timing.pacing. This is normal as Maya is trying to add in inbetweens for all your keyframes, remember Maya is not an animator. You will     
