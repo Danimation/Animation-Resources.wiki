@@ -33,4 +33,16 @@ At this stage you are going to change from stepped tangents to spline tangents.
 One of the main things to note about changing from stepped tangents to spline tangents is that your animation now might end up looking a bit floaty or feel off in the overall timing.pacing. This is normal as Maya is trying to add in inbetweens for all your keyframes, remember Maya is not an animator. You will need to adjust the tangent handles in the graph editor and add in more keyframes and adjust existing keyframes to make sure that your animation is flowing properly and that the timing is working like you intend it to.
 
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/48dd6578-e4b0-4144-90c1-33ba99a77093)
-`https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Animation/images/GUID-CA12BA28-219D-44A3-B551-B17C0DDA477B.gif`    
+![](https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Animation/images/GUID-CA12BA28-219D-44A3-B551-B17C0DDA477B.gif)
+![](https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Animation/images/GUID-431AA4E3-2527-496A-BBBC-1736E1C6DE4C.gif)
+
+I recommend also working on the smaller details such as fingers, face, hair, accessories etc. You want to push your shot as close to the final as possible. 
+
+## Polish
+
+At this stage you do not want to be focusing on the overall timing and posing. You want to focus on all the little details that push the shot to the next level. 
+
+![](https://i0.wp.com/thinkinganimation.com/wp-content/uploads/2017/08/p3envpm1wncy1jumo8sq.gif?resize=800%2C450)
+_*https://www.polyarcgames.com/games/moss_
+
+Think about all the small details, subtlety overlapping actions, follow through, and anticipation ect. In animation we are creating the illusion of life and every small detail counts.
