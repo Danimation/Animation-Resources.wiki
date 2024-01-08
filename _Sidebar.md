@@ -2,7 +2,7 @@
 * [Animation Settings](https://github.com/Danimation/Animation-Resources/wiki/Animation-Settings)
 * [Playblast Settings](https://github.com/Danimation/Animation-Resources/wiki/Playblast-Settings)
 * [Blocking](https://github.com/Danimation/Animation-Resources/wiki/Blocking)
-* Posing
+* [Posing](https://github.com/Danimation/Animation-Resources/wiki/Posing)
 * Reference
 * Tools and Plugins
 * Custom Hotkeys
