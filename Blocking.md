@@ -30,4 +30,7 @@ Most of your general posing is done, you can still be changing timing, but look 
 
 At this stage you are going to change from stepped tangents to spline tangents. 
 
-One of the main things to note about changing from stepped tangents to spline tangents is that your animation now might end up looking a bit floaty or feel off in the overall timing.pacing. This is normal as Maya is trying to add in inbetweens for all your keyframes, remember Maya is not an animator. You will     
+One of the main things to note about changing from stepped tangents to spline tangents is that your animation now might end up looking a bit floaty or feel off in the overall timing.pacing. This is normal as Maya is trying to add in inbetweens for all your keyframes, remember Maya is not an animator. You will need to adjust the tangent handles in the graph editor and add in more keyframes and adjust existing keyframes to make sure that your animation is flowing properly and that the timing is working like you intend it to.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/48dd6578-e4b0-4144-90c1-33ba99a77093)
+    
