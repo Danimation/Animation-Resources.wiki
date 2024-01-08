@@ -3,7 +3,7 @@ Understanding posing is fundamental to good animation. If your posing is weak yo
 There are a lot of things to keep in mind when it comes to your posing, it is a complex subject but you will get better the more you focus on it. Some areas to focus on are:
 
 1. Line of action
-2. Weight
+2. Weight and Balance
 3. Asymmetry
 4. Motivation/Personality 
 5. Readability/Silhouette  
@@ -21,3 +21,7 @@ There are a few things you want to make sure you avoid in your poses. You want t
 2. Off Balance/No sense of gravity - Unless your character is in space or water, you need to make sure that they are being affected by gravity in their posing. In most cases, you want your character to be balanced in their pose and not like they are going to fall over. Think about your character's centre of mass, this should be placed in such a way that your character would not fall over unless that is the intention of the pose.
 
 ![](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.animatorisland.com%2Fwp-content%2Fuploads%2F2013%2F03%2FPosingPart10002.jpg&f=1&nofb=1&ipt=e23b799f955545f470cc0895692f3078122f80552c848f0c1404635e84d3c80a&ipo=images) 
+
+3. Stereotypical and Bland - When you think of poses try not to go with a stereotypical, try to think outside of the box with your poses. An example of a pose to avoid would be the stereotypical thinking pose with the hand under the chin. Embody your poses with the personality of the character, each pose tells a bit of your story.
+
+## What to do 
