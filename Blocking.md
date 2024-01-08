@@ -5,7 +5,8 @@ When you are starting out your animation, you are usually going to go through 3 
 3. Spline
 4. Polish
 
-``
+[Stages of Blocking](https://youtu.be/ZdnboRNNSOk)
+
 _*It is important to note that before you start out any animation project, you plan out what your shot is going to be and shoot/gather video and picture references._ 
 
 ## Blocking A
