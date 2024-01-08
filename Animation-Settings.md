@@ -9,6 +9,7 @@ There are my primary settings that I set and forget and there are my secondary s
 These settings are changed within the preferences menu in Maya.
 
 Preferences can be accessed in two different areas.
+
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/886e485a-17f2-47d0-90b3-edef13021f22) 
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/d11f8354-48e0-4081-a45b-be587f9ff24a)
 
