@@ -12,5 +12,6 @@ The first thing you want to do once you have compiled your video reference is to
 
 I recommend using a tool like [Syncsketch](https://syncsketch.com/), [Keyframe Pro](https://zurbrigg.com/keyframe-pro) or Photoshop to do some drawovers on your reference to help with identifying poses and where the force is being driven from and so forth.
 
-![image](https://github.com/Danimation/Animation-Resources/assets/46322612/43b812f3-85f4-423f-b276-189beadc7138)
-  
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/d53a7c33-fb05-4af2-9cca-835d9d6c402a)
+
+Tools like [Syncsketch](https://syncsketch.com/) allow you to save your video with your drawovers, which you can then bring into Maya. When it comes to bringing video references into Maya you can convert your video to an image sequence or a **.mov** file. 
