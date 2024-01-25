@@ -5,6 +5,6 @@
 * [Posing](https://github.com/Danimation/Animation-Resources/wiki/Posing)
 * [Reference](https://github.com/Danimation/Animation-Resources/wiki/Reference)
 * Tools and Plugins
-* Custom Hotkeys
+* [Custom Hotkeys](https://github.com/Danimation/Animation-Resources/wiki/Custom-Hotkeys)
 * Resources
 * [Software](https://github.com/Danimation/Animation-Resources/wiki/Software)
