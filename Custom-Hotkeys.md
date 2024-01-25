@@ -35,10 +35,13 @@ These are the main custom hotkeys that I use:
 - Ctrl + W = Playblast (Custom Script)
 - Shift + C = Cycle Perspective Camera (Custom Script)
 
-Playblast script (Python):
+Scripts used in hotkeys:
 
-Cycle Perspective (Python):
-Maya_Scripts/Python/Cycle_through_Perspective_Cameras.py
+[Playblast script (Python)](https://github.com/Danimation/Animation-Resources/blob/main/Maya_Scripts/Python/Cycle_through_Perspective_Cameras.py)
+
+[Cycle Perspective (Python)](https://github.com/Danimation/Animation-Resources/blob/main/Maya_Scripts/Python/Cycle_through_Perspective_Cameras.py)
+
+[Cycle Perspective (Mel)](https://github.com/Danimation/Animation-Resources/blob/main/Maya_Scripts/Mel/Toggle_Persp_Camera.mel)
 
 
 
