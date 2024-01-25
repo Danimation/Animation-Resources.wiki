@@ -4,3 +4,26 @@ Hotkeys tend to be very personal to one's workflow. Hotkeys that work for me mig
 
 You can find some hotkey recommendations online such as these:
 
+- [Andrew Animations](https://www.youtube.com/watch?v=FDKE5png-d8)
+- [David Gibson/Poodle Time](https://twitter.com/PoodleTime/status/1469420625009721345)
+
+
+I like to use a macro pad for my hotkeys and there are several solutions for this. Here are some macro pads you can use:
+
+- [Stream Deck](https://www.elgato.com/us/en/s/welcome-to-stream-deck)
+- [Loop Deck](https://loupedeck.com/)
+- [Stream Controller](https://www.razer.com/streaming-accessories/razer-stream-controller)
+- [Programmable Macro Pad](https://voltcave.com/programmable-keypads/)
+
+Macro pads are not necessary but can make your workflow a lot faster. I use a 15-key stream deck.
+
+### My hotkey setup
+
+I use a 15-key stream deck for my hotkeys at my home set-up and just general keyboard hotkeys at my work set-up. A lot of studios do not allow you to plug in a bunch of peripherals and add a bunch of scripts and plugins without permission from the IT department.
+
+My stream deck setup is as follows:
+
+
+My keyboard setup is as follows:
+
+
