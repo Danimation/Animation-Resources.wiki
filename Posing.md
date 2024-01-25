@@ -25,3 +25,7 @@ There are a few things you want to make sure you avoid in your poses. You want t
 3. Stereotypical and Bland - When you think of poses try not to go with a stereotypical, try to think outside of the box with your poses. An example of a pose to avoid would be the stereotypical thinking pose with the hand under the chin. Embody your poses with the personality of the character, each pose tells a bit of your story.
 
 ## What to do 
+
+We want our poses to feel as natural as possible, and a lot of your posing choices will be dictated by the character you are animating, for example, a robot vs an old man. 
+
+But there are some basic things that you want to be thinking about at all times with your poses. You want to be focusing on things such as asymmetry, weight distribution and the line of action.   
