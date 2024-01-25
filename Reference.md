@@ -15,3 +15,7 @@ I recommend using a tool like [Syncsketch](https://syncsketch.com/), [Keyframe P
 ![image](https://github.com/Danimation/Animation-Resources/assets/46322612/d53a7c33-fb05-4af2-9cca-835d9d6c402a)
 
 Tools like [Syncsketch](https://syncsketch.com/) allow you to save your video with your drawovers, which you can then bring into Maya. When it comes to bringing video references into Maya you can convert your video to an image sequence or a **.mov** file. 
+
+### Bringing video reference to Maya
+
+Maya can be particular when it comes to bringing in reference videos. Maya does not support a lot of video formats and I recommend using the **.mov** format if you are using a video. You can also convert your video to an image sequence.
