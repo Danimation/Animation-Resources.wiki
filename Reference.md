@@ -2,4 +2,15 @@ When it comes to animation, your best friend is reference material. Nowadays we 
 
 Now you don't want to go into gathering your references blindly, plan out your shot before you start gathering references and if you are filming yourself, do as many takes as you can. Don't be afraid to edit multiple videos and images together to get a final reference piece to work off of.
 
- 
+The way I like to use reference is as a general guide. This flow chart is a good example of a reference workflow:
+
+![Reference_Flow](https://github.com/Danimation/Animation-Resources/assets/46322612/e08445cf-0e38-4000-b2aa-fb1f8f24a6e4)
+
+### What do you do with your video reference? 
+
+The first thing you want to do once you have compiled your video reference is to start analysing it to find key poses, breakdowns, weight, force distribution and where the action is being driven from.
+
+I recommend using a tool like [Syncsketch](https://syncsketch.com/), [Keyframe Pro](https://zurbrigg.com/keyframe-pro) or Photoshop to do some drawovers on your reference to help with identifying poses and where the force is being driven from and so forth.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/43b812f3-85f4-423f-b276-189beadc7138)
+  
