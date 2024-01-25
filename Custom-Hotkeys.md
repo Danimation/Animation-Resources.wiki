@@ -13,9 +13,9 @@ I like to use a macro pad for my hotkeys and there are several solutions for thi
 - [Stream Deck](https://www.elgato.com/us/en/s/welcome-to-stream-deck)
 - [Loop Deck](https://loupedeck.com/)
 - [Stream Controller](https://www.razer.com/streaming-accessories/razer-stream-controller)
-- [Programmable Macro Pad](https://voltcave.com/programmable-keypads/)
+- [Programmable Macro Pad list](https://voltcave.com/programmable-keypads/)
 
-Macro pads are not necessary but can make your workflow a lot faster. I use a 15-key stream deck.
+Macro pads are not necessary but can make your workflow a lot faster.
 
 ### My hotkey setup
 
