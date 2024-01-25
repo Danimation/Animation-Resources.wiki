@@ -26,4 +26,16 @@ My stream deck setup is as follows:
 
 My keyboard setup is as follows:
 
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/8043f922-4b5e-4b68-82c9-9601f022adec)
+
+These are the main custom hotkeys that I use:
+
+- Ctrl + 4 = Copy Key
+- Ctrl + 5 = Paste Keys
+- Ctrl + W = Playblast (Custom Script)
+- Shift + C = Cycle Perspective Camera (Custom Script)
+
+
+
+
 
