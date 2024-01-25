@@ -7,4 +7,4 @@
 * Tools and Plugins
 * Custom Hotkeys
 * Resources
-* Software
+* [Software](https://github.com/Danimation/Animation-Resources/wiki/Software)
