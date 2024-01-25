@@ -18,4 +18,16 @@ Tools like [Syncsketch](https://syncsketch.com/) allow you to save your video wi
 
 ### Bringing video reference to Maya
 
-Maya can be particular when it comes to bringing in reference videos. Maya does not support a lot of video formats and I recommend using the **.mov** format if you are using a video. You can also convert your video to an image sequence.
+Maya can be particular when it comes to bringing in reference videos. Maya does not support a lot of video formats and I recommend using the **.mov** format if you are using a video. You can also convert your video to an image sequence. I recommend using an image sequence over using a video file. You can convert a video to **.mov** or an image sequence using a tool like media encoder.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/e83ecbd7-3348-44c9-9378-fe864f96d938)
+
+You can bring in the image sequence or video as an image plane.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/7fc5b621-5ebe-4dfe-b284-6339918f5662)
+
+_*It is important to note that the image plane will be tied to the camera_
+
+If you bring in an image sequence you have to adjust the image plane settings to let Maya know it is an image sequence. This can be done by enabling the image sequence option in the image plane attributes.
+
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/8ebde8e5-3ec6-4215-912d-35ec9898cc46)
