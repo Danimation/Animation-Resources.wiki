@@ -12,6 +12,14 @@ The more you work within Maya the more you are going to utilise script and even 
 
 There are plenty of scripts available for free on the web as well as some that you have to purchase. 
 
+### Adding a script
+
+Every script is different in how to install or run it. Most scripts will include a how-to-install file. 
+
+### Scripts that I use 
+
+There are a few scripts that I use on a day-to-day basis.
+
 ## Plugins
 
 Plugins are similar to scripts in that they can automate several tasks. But unlike scripts, they usually have a UI and can add additional functions to Maya. 
