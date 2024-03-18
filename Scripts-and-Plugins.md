@@ -20,15 +20,17 @@ Scripts that you get will be written out in either Mel or Python and sometimes i
 
 Here is an example of a perspective camera toggle Mel script:
 
-`// /////////////////////////////////////////////////////
+***
+
+// /////////////////////////////////////////////////////
 // This will toggle the graph editor open and closed //
 //////////////////////////////////////////////////////
 
 if (`window -q -ex graphEditor1Window`)
 	deleteUI graphEditor1Window;
 else
-	tearOffPanel "Graph Editor" "graphEditor" true;`
-
+	tearOffPanel "Graph Editor" "graphEditor" true;
+***
 ### Scripts that I use 
 
 There are a few scripts that I use on a day-to-day basis.
