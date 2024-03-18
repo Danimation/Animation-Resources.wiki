@@ -4,7 +4,7 @@
 * [Blocking](https://github.com/Danimation/Animation-Resources/wiki/Blocking)
 * [Posing](https://github.com/Danimation/Animation-Resources/wiki/Posing)
 * [Reference](https://github.com/Danimation/Animation-Resources/wiki/Reference)
-* Tools and Plugins
+* [Tools and Plugins] (https://github.com/Danimation/Animation-Resources/wiki/Scripts-and-Plugins)
 * [Custom Hotkeys](https://github.com/Danimation/Animation-Resources/wiki/Custom-Hotkeys)
 * Resources
 * [Software](https://github.com/Danimation/Animation-Resources/wiki/Software)
