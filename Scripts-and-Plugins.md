@@ -19,18 +19,9 @@ Every script is different in how to install or run it. Most scripts will include
 Scripts that you get will be written out in either Mel or Python and sometimes include notes to let you know what each part of the script is doing. 
 
 Here is an example of a perspective camera toggle Mel script:
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/ff18822e-92af-4012-9ca3-b1da08bd2c27)
+[_Toggle Persp Camera Script_](https://github.com/Danimation/Animation-Resources/blob/main/Maya_Scripts/Mel/Toggle_Graph_Editor.mel)
 
-***
-
-// /////////////////////////////////////////////////////
-// This will toggle the graph editor open and closed //
-//////////////////////////////////////////////////////
-
-if (`window -q -ex graphEditor1Window`)
-	deleteUI graphEditor1Window;
-else
-	tearOffPanel "Graph Editor" "graphEditor" true;
-***
 ### Scripts that I use 
 
 There are a few scripts that I use on a day-to-day basis.
