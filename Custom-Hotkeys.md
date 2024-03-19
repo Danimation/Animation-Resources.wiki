@@ -23,6 +23,8 @@ I use a 15-key stream deck for my hotkeys at my home set-up and just general key
 
 My stream deck setup is as follows:
 
+![image](https://github.com/Danimation/Animation-Resources/assets/46322612/8d593f6f-8111-4eda-8458-67140445ba23)
+
 
 My keyboard setup is as follows:
 
